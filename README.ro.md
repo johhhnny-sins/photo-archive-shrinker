@@ -15,6 +15,8 @@ Photo Archive Shrinker face pozele JPG deja livrate de aproximativ trei ori mai 
 > [!NOTE]
 > **Versiune timpurie (0.1).** Compară câteva mostre la 100% înainte să micșorezi o arhivă întreagă.
 
+![Demo: Photo Archive Shrinker](images/demo.gif)
+
 ## Ce s-a testat
 
 | Configurație | Rezultat |
@@ -82,6 +84,17 @@ py shrink.py "D:\Photos\Wedding" --undo
 **Merge pe fișiere RAW?** Nu, doar pe JPG.
 
 **Pot alege calitatea?** Da, de la `--quality 60` la `95`. Implicit e 80.
+
+## Alte unelte gratuite
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ro.md): Copiază cardurile SD pe două discuri și verifică fiecare fișier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ro.md): Expunere și temperatură de culoare în serie în Lightroom Classic, învățate din editările tale
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ro.md): Găsește pozele RAW pe care nu le-ai exportat și le mută separat
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ro.md): Copiază pozele de pe un telefon Android pe PC prin USB, cu verificare
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ro.md): Oprește aplicațiile inutile de pe Android prin ADB, fără root, reversibil
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ro.md): Eliberează memorie pe un televizor LG webOS cu root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ro.md): Transformă radioul străin în text pe PC-ul tău, cu server MCP pentru Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ro.md): Păstrează în Git istoricul paginilor și articolelor WordPress
 
 ## Contribuie
 

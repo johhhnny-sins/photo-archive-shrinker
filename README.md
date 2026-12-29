@@ -15,6 +15,8 @@ Photo Archive Shrinker makes the JPG photos you already delivered about three ti
 > [!NOTE]
 > **Early version (0.1).** Compare a few samples at 100% before you shrink a whole archive.
 
+![Demo: Photo Archive Shrinker](images/demo.gif)
+
 ## What has been tested
 
 | Setup | Status |
@@ -82,6 +84,17 @@ py shrink.py "D:\Photos\Wedding" --undo
 **Does it work on RAW files?** No, only JPG.
 
 **Can I choose the quality?** Yes, `--quality 60` to `95`. The default is 80.
+
+## More free tools
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive): Copy SD cards to two drives and verify every file
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure): Batch exposure and white balance in Lightroom Classic, learned from your own edits
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup): Find the RAW photos you never exported and move them aside
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup): Copy photos from an Android phone to a PC over USB, verified
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv): Free up memory on a rooted LG webOS TV
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup): Keep the history of your WordPress pages and posts in Git
 
 ## Contributing
 

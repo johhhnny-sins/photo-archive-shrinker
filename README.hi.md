@@ -15,6 +15,8 @@ Photo Archive Shrinker आपकी डिलीवर की जा चुक�
 > [!NOTE]
 > **शुरुआती संस्करण (0.1)।** पूरा आर्काइव छोटा करने से पहले कुछ नमूनों को 100% पर मिलाकर देखें।
 
+![डेमो: Photo Archive Shrinker](images/demo.gif)
+
 ## क्या-क्या जाँचा गया
 
 | सेटअप | नतीजा |
@@ -82,6 +84,17 @@ py shrink.py "D:\Photos\Wedding" --undo
 **क्या यह RAW फ़ाइलों पर चलता है?** नहीं, सिर्फ़ JPG पर।
 
 **क्या मैं क्वालिटी चुन सकता हूँ?** हाँ, `--quality` 60 से 95 तक। डिफ़ॉल्ट 80 है।
+
+## और मुफ़्त टूल
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.hi.md): SD कार्ड को दो ड्राइव पर कॉपी करता है और हर फ़ाइल जाँचता है
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.hi.md): Lightroom Classic में एक साथ कई फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस, आपकी अपनी एडिटिंग से सीखकर
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.hi.md): वे RAW फ़ोटो ढूँढता है जिन्हें आपने कभी एक्सपोर्ट नहीं किया और उन्हें अलग रखता है
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.hi.md): Android फ़ोन की फ़ोटो USB से PC पर कॉपी करता है और जाँचता है
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.hi.md): ADB से Android के बेकार ऐप बंद करता है, बिना रूट, वापस चालू किए जा सकते हैं
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.hi.md): रूट किए हुए LG webOS टीवी की मेमोरी खाली करता है
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.hi.md): विदेशी रेडियो को आपके PC पर टेक्स्ट में बदलता है, Claude के लिए MCP सर्वर के साथ
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.hi.md): WordPress के पेज और पोस्ट का इतिहास Git में रखता है
 
 ## योगदान दें
 

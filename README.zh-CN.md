@@ -15,6 +15,8 @@ Photo Archive Shrinker 能把已经交付的 JPG 照片缩小到原来的约三�
 > [!NOTE]
 > **早期版本 (0.1)。** 压缩整个存档之前，请先以 100% 大小对比几张样片。
 
+![演示: Photo Archive Shrinker](images/demo.gif)
+
 ## 测试情况
 
 | 环境 | 结果 |
@@ -82,6 +84,17 @@ py shrink.py "D:\Photos\Wedding" --undo
 **支持 RAW 文件吗？** 不支持，只处理 JPG。
 
 **可以选择质量吗？** 可以，`--quality` 的范围是 60 到 95，默认为 80。
+
+## 更多免费工具
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.zh-CN.md): 将 SD 卡复制到两个硬盘并校验每个文件
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.zh-CN.md): 在 Lightroom Classic 中批量调整曝光和白平衡，从你自己的修图中学习
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.zh-CN.md): 找出从未导出的 RAW 照片并移到单独的文件夹
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.zh-CN.md): 通过 USB 将安卓手机照片复制到电脑并校验
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.zh-CN.md): 通过 ADB 停用安卓预装软件，无需 root，可恢复
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.zh-CN.md): 为已 root 的 LG webOS 电视释放内存
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.zh-CN.md): 在电脑上把外语广播转成文字，并为 Claude 提供 MCP 服务器
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.zh-CN.md): 用 Git 保存 WordPress 页面和文章的历史记录
 
 ## 参与贡献
 

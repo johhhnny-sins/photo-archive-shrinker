@@ -15,6 +15,8 @@ Photo Archive Shrinker는 이미 납품한 JPG 사진을 약 3분의 1 크기로
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 전체 사진을 줄이기 전에 몇 장을 100% 크기로 비교해 보세요.
 
+![데모: Photo Archive Shrinker](images/demo.gif)
+
 ## 테스트한 환경
 
 | 환경 | 결과 |
@@ -82,6 +84,17 @@ py shrink.py "D:\Photos\Wedding" --undo
 **RAW 파일도 되나요?** 아니요, JPG만 됩니다.
 
 **품질을 고를 수 있나요?** 네, `--quality` 60에서 95까지 가능하며 기본값은 80입니다.
+
+## 다른 무료 도구
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ko.md): SD 카드를 두 드라이브에 복사하고 모든 파일을 검증
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ko.md): Lightroom Classic에서 노출과 화이트 밸런스를 일괄 보정, 내 편집에서 학습
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ko.md): 내보내지 않은 RAW 사진을 찾아 따로 옮기기
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ko.md): Android 휴대폰 사진을 USB로 PC에 복사하고 검증
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ko.md): ADB로 Android 불필요한 앱 비활성화, 루팅 불필요, 되돌리기 가능
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ko.md): 루팅된 LG webOS TV의 메모리 확보
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ko.md): 외국 라디오를 PC에서 텍스트로 변환, Claude용 MCP 서버 포함
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ko.md): WordPress 페이지와 글의 변경 기록을 Git에 저장
 
 ## 기여하기
 

@@ -15,6 +15,8 @@ Photo Archive Shrinker divise par trois environ la taille des photos JPG que vou
 > [!NOTE]
 > **Première version (0.1).** Comparez quelques exemples à 100 % avant de traiter toute une archive.
 
+![Démonstration: Photo Archive Shrinker](images/demo.gif)
+
 ## Ce qui a été testé
 
 | Configuration | Résultat |
@@ -82,6 +84,17 @@ py shrink.py "D:\Photos\Wedding" --undo
 **Cela marche-t-il avec les fichiers RAW ?** Non, uniquement avec les JPG.
 
 **Puis-je choisir la qualité ?** Oui, de `--quality 60` à `95`. La valeur par défaut est 80.
+
+## D’autres outils gratuits
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.fr.md): Copie les cartes SD sur deux disques et vérifie chaque fichier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.fr.md): Exposition et balance des blancs par lot dans Lightroom Classic, apprises de vos propres retouches
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.fr.md): Trouve les photos RAW jamais exportées et les met de côté
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.fr.md): Copie les photos d’un téléphone Android vers un PC en USB, avec vérification
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.fr.md): Désactive les applications inutiles d’Android via ADB, sans root, réversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.fr.md): Libère de la mémoire sur un téléviseur LG webOS rooté
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.fr.md): Transforme la radio étrangère en texte sur votre PC, avec un serveur MCP pour Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.fr.md): Garde dans Git l’historique de vos pages et articles WordPress
 
 ## Contribuer
 
