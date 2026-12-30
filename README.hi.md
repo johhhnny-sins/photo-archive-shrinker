@@ -12,6 +12,12 @@ Photo Archive Shrinker आपकी डिलीवर की जा चुक�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="टिप देकर सहयोग करें" height="46"></a>
 </p>
 
+**यही क्यों**
+
+- **पूरे फ़ोल्डर के लिए undo**: मूल फ़ोटो अलग रखी जाती हैं और एक कमांड से लौट आती हैं
+- **तेज़ और छोटी फ़ाइलें**: मेरे टेस्ट में Caesium से 1.6 गुना तेज़, लगभग बराबर नापी गई क्वालिटी पर 10% छोटी फ़ाइलें
+- **शुरू से सुरक्षित**: पहले सिमुलेशन करता है और EXIF डेटा रखता है
+
 > [!NOTE]
 > **शुरुआती संस्करण (0.1)।** पूरा आर्काइव छोटा करने से पहले कुछ नमूनों को 100% पर मिलाकर देखें।
 
@@ -84,6 +90,8 @@ py shrink.py "D:\Photos\Wedding" --undo
 | [JPEGmini Pro](https://jpegmini.com/pricing) | $59, बिना छूट के | – |
 
 30 दिसंबर 2026 को जाँचा गया। Caesium और JPEGmini में विंडो है और वे ज़्यादा फ़ॉर्मैट सँभालते हैं। Photo Archive Shrinker पूरे JPG आर्काइव के लिए है: यह मूल फ़ोटो अलग रखता है और एक कमांड से उन्हें लौटा देता है।
+
+स्पीड टेस्ट: 24 मेगापिक्सल की 40 फ़ोटो, 340 MB। Photo Archive Shrinker ने 4.9 सेकंड में 40 MB बनाए। Caesium (कमांड लाइन 1.5.0, क्वालिटी 83) ने 7.6 सेकंड में 44 MB बनाए; SSIMULACRA2 से नापी क्वालिटी लगभग बराबर रही। AMD Ryzen 5 5600X, Windows 11।
 
 ## अक्सर पूछे जाने वाले सवाल
 

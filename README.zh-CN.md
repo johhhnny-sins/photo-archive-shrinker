@@ -12,6 +12,12 @@ Photo Archive Shrinker 能把已经交付的 JPG 照片缩小到原来的约三�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **整个文件夹可撤销**：原图会移到一旁，一条命令即可恢复
+- **又快又小**：在我的测试中比 Caesium 快 1.6 倍，在测得画质基本相同的情况下文件小 10%
+- **默认安全**：先模拟，并保留 EXIF 数据
+
 > [!NOTE]
 > **早期版本 (0.1)。** 压缩整个存档之前，请先以 100% 大小对比几张样片。
 
@@ -84,6 +90,8 @@ py shrink.py "D:\Photos\Wedding" --undo
 | [JPEGmini Pro](https://jpegmini.com/pricing) | $59（未打折） | – |
 
 核对日期：2026 年 12 月 30 日。Caesium 和 JPEGmini 有图形窗口，支持更多格式。Photo Archive Shrinker 专为整个 JPG 存档设计：原图会移到一旁，一条命令即可恢复。
+
+速度测试：40 张 2400 万像素照片，共 340 MB。Photo Archive Shrinker 用时 4.9 秒，得到 40 MB；Caesium（命令行版 1.5.0，质量 83）用时 7.6 秒，得到 44 MB，两者用 SSIMULACRA2 测得的画质基本相同。AMD Ryzen 5 5600X，Windows 11。
 
 ## 常见问题
 

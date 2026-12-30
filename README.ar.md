@@ -14,6 +14,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" height="46"></a>
 </p>
 
+**لماذا هذه الأداة**
+
+- **تراجع عن المجلد كله**: تُنقل الأصول جانبًا ويعيدها أمر واحد
+- **سريعة وبملفات أصغر**: أسرع من Caesium بمقدار 1.6 مرة في اختباري، وملفات أصغر بنسبة 10% بجودة مقيسة متقاربة
+- **آمنة افتراضيًا**: تحاكي أولًا وتحافظ على بيانات EXIF
+
 > **إصدار مبكر (0.1).** قارن بعض العينات بحجم 100% قبل أن تصغّر أرشيفًا كاملًا.
 
 ![عرض توضيحي: Photo Archive Shrinker](images/demo.gif)
@@ -89,6 +95,8 @@ py shrink.py "D:\Photos\Wedding" --undo
 | [JPEGmini Pro](https://jpegmini.com/pricing) | 59$ دون خصومات | – |
 
 جرى التحقق في 30 ديسمبر 2026. توفر Caesium وJPEGmini نافذة وتدعمان صيغًا أكثر. صُممت Photo Archive Shrinker لأرشيفات JPG كاملة: تنقل الأصول جانبًا، ويعيدها أمر واحد.
+
+اختبار السرعة: 40 صورة بدقة 24 ميغابكسل، 340 MB. احتاجت Photo Archive Shrinker إلى 4.9 ثانية وأنتجت 40 MB. واحتاجت Caesium (سطر الأوامر 1.5.0، الجودة 83) إلى 7.6 ثانية وأنتجت 44 MB، بجودة متقاربة حسب قياس SSIMULACRA2. المعالج AMD Ryzen 5 5600X، نظام Windows 11.
 
 ## الأسئلة الشائعة
 

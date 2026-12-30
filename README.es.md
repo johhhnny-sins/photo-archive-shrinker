@@ -12,6 +12,12 @@ Photo Archive Shrinker reduce a cerca de un tercio las fotos JPG que ya entregas
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Deshacer para toda la carpeta**: los originales se apartan y un comando los devuelve
+- **Rápida y compacta**: 1,6 veces más rápida que Caesium en mi prueba, con archivos un 10% más pequeños a una calidad medida casi igual
+- **Segura por defecto**: primero simula y conserva los datos EXIF
+
 > [!NOTE]
 > **Versión inicial (0.1).** Compara algunas muestras al 100 % antes de reducir un archivo entero.
 
@@ -84,6 +90,8 @@ py shrink.py "D:\Photos\Wedding" --undo
 | [JPEGmini Pro](https://jpegmini.com/pricing) | $59, sin descuentos | – |
 
 Comprobado el 30 de diciembre de 2026. Caesium y JPEGmini tienen ventana y admiten más formatos. Photo Archive Shrinker está pensado para archivos JPG completos: aparta los originales y un solo comando los devuelve.
+
+Prueba de velocidad: 40 fotos de 24 megapíxeles, 340 MB. Photo Archive Shrinker tardó 4,9 s y generó 40 MB. Caesium (línea de comandos 1.5.0, calidad 83) tardó 7,6 s y generó 44 MB, con una calidad casi igual medida con SSIMULACRA2. AMD Ryzen 5 5600X, Windows 11.
 
 ## Preguntas frecuentes
 
