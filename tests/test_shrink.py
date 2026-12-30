@@ -40,6 +40,18 @@ class T(unittest.TestCase):
         self.assertEqual(self.go()[0], 0)
         self.assertEqual(before, self.files(self.t.name))
 
+    def test_standard_quality_95_is_shrunk_once(self):
+        for q in (85, 91, 92, 95):   # 92 and up are large, although their tables look as coarse as some jpegli ones
+            photo(self.root / f"{q}.jpg", q=q)
+        self.go("--run")
+        self.assertEqual(sorted(p.name for p in self.orig.glob("*.jpg")), ["92.jpg", "95.jpg"])
+        self.assertIn("To shrink: 0 photos", self.go()[1])
+
+    def test_own_output_is_never_shrunk_again(self):
+        for q in (80, 88, 90, 92):
+            photo(self.root / "a.jpg")
+            self.assertFalse(s.still_large(s.smaller(s.encoder(), self.root / "a.jpg", q)[1]), q)
+
     def test_run_metadata_and_undo(self):
         ex = Image.Exif(); ex[0x0112] = 6; ex[0x010F] = "Camera"; ex[0x9003] = "2026:06:14 12:00:00"
         icc = ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()

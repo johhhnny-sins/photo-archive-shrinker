@@ -24,6 +24,11 @@ HERE = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
 JOURNAL = "_shrink_journal.csv"
 TMP = ".shrink-tmp"
 STILL_LARGE = 5   # mean of the luma quantization table: about 1-3 for quality 95-100, 8-12 for quality 80
+# The standard luma table (zigzag order) that libjpeg, Windows and many phones scale by quality. Its mean at quality 92-95 is 6-9,
+# as high as in photos this tool made at --quality 88-92, so it is recognised exactly instead of raising STILL_LARGE.
+_STD = (16, 11, 12, 14, 12, 10, 16, 14, 13, 14, 18, 17, 16, 19, 24, 40, 26, 24, 22, 22, 24, 49, 35, 37, 29, 40, 58, 51, 61, 60, 57, 51,
+        56, 55, 64, 72, 92, 78, 64, 68, 87, 69, 55, 56, 80, 109, 81, 87, 95, 98, 103, 104, 103, 62, 77, 113, 121, 112, 100, 120, 92, 101, 103, 99)
+STANDARD_HIGH = {bytes(max(1, (v * (200 - 2 * q) + 50) // 100) for v in _STD) for q in range(92, 96)}
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
@@ -62,6 +67,10 @@ def quant_mean(data):
             t = data[a + 5:a + 5 + (128 if wide else 64)]
             return sum(int.from_bytes(t[k:k + 2], "big") for k in range(0, 128, 2)) / 64 if wide else sum(t) / 64
     raise ValueError("no quantization table")
+
+
+def still_large(data):
+    return quant_mean(data) < STILL_LARGE or any(m == 0xDB and data[a + 5:a + 69] in STANDARD_HIGH for m, a, _ in segments(data)[0])
 
 
 def frame(data):
@@ -167,8 +176,8 @@ def scan(root, originals, exclude):
     for p in photos(root, originals, exclude):
         try:
             with open(p, "rb") as f:
-                q = quant_mean(f.read(1 << 20))   # shortcut: headers over 1 MB count as unreadable, raise it if one shows up
-            if q < STILL_LARGE:
+                large_enough = still_large(f.read(1 << 20))   # shortcut: headers over 1 MB count as unreadable, raise it if one shows up
+            if large_enough:
                 large.append(p)
             else:
                 done += 1
