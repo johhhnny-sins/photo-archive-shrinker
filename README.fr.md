@@ -75,6 +75,16 @@ py shrink.py "D:\Photos\Wedding" --undo
 
 > Lis AGENTS.md. Lance la simulation, explique-moi le résultat et demande-moi avant toute modification.
 
+## Comparaison avec d’autres outils
+
+| Outil | Prix | Téléchargement pour Windows |
+|---|---|---|
+| **Photo Archive Shrinker** | **Gratuit** | **13 MB** |
+| [Caesium 2.8.5](https://github.com/Lymphatus/caesium-image-compressor) | Gratuit | 22 MB |
+| [JPEGmini Pro](https://jpegmini.com/pricing) | $59 | – |
+
+Vérifié le 30 décembre 2026. Caesium et JPEGmini ont une fenêtre et gèrent plus de formats. Photo Archive Shrinker est fait pour des archives JPG entières : il met les originaux de côté et une seule commande les remet en place.
+
 ## Questions fréquentes
 
 **Y a-t-il une perte de qualité ?** Oui, légère : la compression JPG est irréversible. Gardez les originaux des photos que vous comptez imprimer en grand ou retoucher.
