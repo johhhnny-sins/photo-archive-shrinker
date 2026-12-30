@@ -81,7 +81,7 @@ py shrink.py "D:\Photos\Wedding" --undo
 |---|---|---|
 | **Photo Archive Shrinker** | **무료** | **13 MB** |
 | [Caesium 2.8.5](https://github.com/Lymphatus/caesium-image-compressor) | 무료 | 22 MB |
-| [JPEGmini Pro](https://jpegmini.com/pricing) | $59 | – |
+| [JPEGmini Pro](https://jpegmini.com/pricing) | $59(할인 전) | – |
 
 2026년 12월 30일에 확인했습니다. Caesium과 JPEGmini는 창이 있고 더 많은 형식을 지원합니다. Photo Archive Shrinker는 JPG 보관함 전체를 위한 도구입니다. 원본을 따로 옮겨 두고 명령 하나로 되돌립니다.
 
